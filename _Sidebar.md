@@ -1,1 +1,1 @@
-this is a test
+- [Home](https://github.com/tysonkaufmann/su-go/wiki)
