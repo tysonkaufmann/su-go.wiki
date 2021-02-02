@@ -26,9 +26,10 @@ We hope that our application can inspire the community to stand up, and get out.
 
 ### Technique / Framework:
 - Web Application using a MERN Stack
-- - Front end ⇒ React
-- - Logic ⇒ NodeJs + ExpressJs
-- - DB ⇒ MongoDB Atlas
+- - Front end ⇒ [React](https://reactjs.org/)
+- - Logic ⇒ [NodeJs](https://nodejs.org/en/) + [ExpressJs](https://expressjs.com/)
+- - DB ⇒ [MongoDB Atlas](https://www.mongodb.com/cloud/atlas)
+- - Map Functionality ⇒ [leaflet](https://leafletjs.com/)
 
 ### User stories for Core Features:
 
