@@ -25,7 +25,7 @@ We hope that our application can inspire the community to stand up, and get out.
 - Home page allowing for filtering of available routes and easy route selection and viewing.
 
 ### Technique / Framework:
-- Web Application using a MERN Stack
+- Web Application using a [MERN Stack](https://www.mongodb.com/mern-stack)
 - - Front end ⇒ [React](https://reactjs.org/)
 - - Logic ⇒ [NodeJs](https://nodejs.org/en/) + [ExpressJs](https://expressjs.com/)
 - - DB ⇒ [MongoDB Atlas](https://www.mongodb.com/cloud/atlas)
