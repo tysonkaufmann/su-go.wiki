@@ -12,7 +12,7 @@ Scribe: Tyson Kaufmann
 
 ### Discussion:
 - Everyone is available at 4:00pm Mondays and Fridays
-- Everyone has experience with NodeJs and MongoDB
+- Everyone has experience with NodeJS and MongoDB
 - Cheng, Mitul, Harsh have experience with React
 - Potential project ideas should be able to follow a MERN stack given everyone is comfortable with the technologies
 - Project ideas:
@@ -64,8 +64,8 @@ Scribe: Tyson Kaufmann
 ### Discussion:
 - TA liked our project proposal, but need to reduce features
 - Instead of having "adventures" - we can cut those out completely for now and focus on routes
-- Since we are given the go-ahead, we should start getting our github environment set up
-- Tyson will set up github environment
+- Since we are given the go-ahead, we should start getting our GitHub environment set up
+- Tyson will set up GitHub environment
 - Mitul will write and add in issues for future work items
 - Harsh will set up the back-end boilerplate to build off of for the project
 - Cheng will set up the front-end boilerplate to build off of for the project
@@ -76,21 +76,21 @@ Scribe: Tyson Kaufmann
 
 ### Assigned Tasks:
 - Tyson:
-  - Set up github environment
+  - Set up GitHub environment
     - Create issue templates
     - Create milestones
-    - Create kanban automated project board
+    - Create Kanban automated project board
   - Add in documentation artifacts
     - Project proposal
     - Commit / coding standard
 - Mitul:
-  - Create and add in issues on github for:
+  - Create and add in issues on GitHub for:
     - Features
     - User Stories
     - Developer Tasks
     - Documentation Requirements
 - Harsh
-  - Research and set up nodejs + express boilerplate code
+  - Research and set up NodeJS + express boilerplate code
     - Create branch for issue number
     - Initialize pull request with linked issue
     - After review - squash and merge commits
@@ -109,7 +109,7 @@ Scribe: Tyson Kaufmann
 - Any issues or concerns need to be raised
 
 ### Discussion:
-- Github environment is now live
+- GitHub environment is now live
 - Front-end and back-end boilerplate still needs to be merged into the main branch
 - Need to create standard for commit messages (squashed commits should reference the affected issue numbers with # sign)
 - Issues are being added for the 4 core features
@@ -130,11 +130,11 @@ Scribe: Tyson Kaufmann
 - Project idea was well received
 - TA stated the project idea would translate well for a mobile application
 - Could see to implement "mobile friendly" interface for the web application
-- Github layout seems great - no issues with how features / user stories / dev tasks are designed
+- GitHub layout seems great - no issues with how features / user stories / dev tasks are designed
 - Stated to make sure everyone on the team has at least one commit to the repo
 
 ### Outcomes:
-- Project setup is on a good track, no foreseeable issues
+- Project setup is on a good track, no foreseeable issues with GitHub environment
 
 ### Assigned Tasks:
 - Tyson:
