@@ -11,6 +11,7 @@ Scribe: Tyson Kaufmann
 - Confirm everyone's schedules to plan future meeting times
 
 ### Discussion:
+- Everyone is available at 4:00pm Mondays and Fridays
 - Everyone has experience with NodeJs and MongoDB
 - Cheng, Mitul, Harsh have experience with React
 - Potential project ideas should be able to follow a MERN stack given everyone is comfortable with the technologies
@@ -25,6 +26,7 @@ Scribe: Tyson Kaufmann
 - Project name will be Stand Up; Get Out (Su;Go)
 
 ### Outcomes:
+- Regular meetings scheduled for 4:00pm each Monday and Friday
 - Decided to pursue the "adventure guide" web application for project
 - Project name chosen: Stand Up; Get Out
 
