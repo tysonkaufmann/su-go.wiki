@@ -1,0 +1,140 @@
+# Meeting Minutes
+(Regular team meetings every Monday and Friday at 4:00pm on team Discord)
+
+
+## Jan 25 @4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Discuss potential project ideas
+- Past experience with technologies / frameworks
+- Confirm everyone's schedules to plan future meeting times
+
+### Discussion:
+- Everyone has experience with NodeJs and MongoDB
+- Cheng, Mitul, Harsh have experience with React
+- Potential project ideas should be able to follow a MERN stack given everyone is comfortable with the technologies
+- Project ideas:
+  - Adventure Guide
+    - Web application where users can create and share routes for outdoor exercise
+  - Personal Finance Budgeter
+    - Web application where a user can upload financial details and help with budgeting
+  - Selling Application
+    - Web application where users can sell goods / services - like Kijiji
+- Decided to go with the "adventure guide" application for project
+- Project name will be Stand Up; Get Out (Su;Go)
+
+### Outcomes:
+- Decided to pursue the "adventure guide" web application for project
+- Project name chosen: Stand Up; Get Out
+
+### Assigned Tasks:
+- All:
+  - Create project proposal
+  - Discuss features and user stories
+- Tyson:
+  - Create meeting with TA
+
+
+## Jan 29 @2:00pm (TA meeting (Ximing))
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Propose adventure guide idea to Ximing
+
+### Discussion:
+- Project idea seems great
+- Too many features listed
+- Confirmation that everyone has experience in the technology stack
+
+### Outcomes:
+- Ximing liked the idea of the project
+- Stated that we have too many features, and should cut some down
+- Given the go-ahead on the project
+
+## Jan 29 @4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Discuss TA meeting
+- Distribute tasks to do over weekend
+
+### Discussion:
+- TA liked our project proposal, but need to reduce features
+- Instead of having "adventures" - we can cut those out completely for now and focus on routes
+- Since we are given the go-ahead, we should start getting our github environment set up
+- Tyson will set up github environment
+- Mitul will write and add in issues for future work items
+- Harsh will set up the back-end boilerplate to build off of for the project
+- Cheng will set up the front-end boilerplate to build off of for the project
+
+### Outcomes:
+- Features on project cut down for a more manageable project (removed adventures)
+- Tasks distributed to each team member for the weekend
+
+### Assigned Tasks:
+- Tyson:
+  - Set up github environment
+    - Create issue templates
+    - Create milestones
+    - Create kanban automated project board
+  - Add in documentation artifacts
+    - Project proposal
+    - Commit / coding standard
+- Mitul:
+  - Create and add in issues on github for:
+    - Features
+    - User Stories
+    - Developer Tasks
+    - Documentation Requirements
+- Harsh
+  - Research and set up nodejs + express boilerplate code
+    - Create branch for issue number
+    - Initialize pull request with linked issue
+    - After review - squash and merge commits
+- Cheng
+  - Research and set up react boilerplate code
+    - Create branch for issue number
+    - Initialize pull request with linked issue
+    - After review - squash and merge commits
+
+
+## Feb 1 @4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Discuss completed tasks
+- Any issues or concerns need to be raised
+
+### Discussion:
+- Github environment is now live
+- Front-end and back-end boilerplate still needs to be merged into the main branch
+- Need to create standard for commit messages (squashed commits should reference the affected issue numbers with # sign)
+- Issues are being added for the 4 core features
+- Had a logo custom made! (thanks Cheng!)
+- Unsure if project is set up correctly (meeting required standards), should meet with TA to discuss
+
+### Outcomes:
+- Meeting created with Tanbir for Feb 2
+
+## Feb 2 @10:00am (TA meeting (Tanbir))
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Discuss project layout if it is meeting required standards
+- Ask if there are any foreseen issues with project idea / planned features and functionality
+
+### Discussion:
+- Project idea was well received
+- TA stated the project idea would translate well for a mobile application
+- Could see to implement "mobile friendly" interface for the web application
+- Github layout seems great - no issues with how features / user stories / dev tasks are designed
+- Stated to make sure everyone on the team has at least one commit to the repo
+
+### Outcomes:
+- Project setup is on a good track, no foreseeable issues
+
+### Assigned Tasks:
+- Tyson:
+  - Set up meeting with Ximing for sprint evaluation
+
