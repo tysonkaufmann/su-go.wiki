@@ -1,4 +1,3 @@
-# Meeting Minutes
 (Regular team meetings every Monday and Friday at 4:00pm on team Discord)
 
 
