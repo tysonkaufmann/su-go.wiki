@@ -139,3 +139,23 @@ Scribe: Tyson Kaufmann
 - Tyson:
   - Set up meeting with Ximing for sprint evaluation
 
+## Feb 4 @5:15pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Discuss plan for Sprint 2
+- Assign issues on GitHub
+
+### Discussion:
+- User login and user profile features (issues #5 and #31) go hand-in-hand. Should focus work on those first for the sprint.
+- Cheng and Mitul will focus on logic / database functionality
+- Harsh will focus on front-end
+- Tyson will focus on upcoming presentation + documentation
+
+### Outcomes:
+- Tasks distributed to all team members
+
+### Assigned Tasks:
+- Tyson:
+  - Add in branching, commit, and coding standard documentation before start of next week
+
