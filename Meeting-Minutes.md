@@ -153,7 +153,7 @@ Scribe: Tyson Kaufmann
 - Tyson will focus on upcoming presentation + documentation
 
 ### Outcomes:
-- Tasks distributed to all team members
+- GitHub issues distributed to all team members
 
 ### Assigned Tasks:
 - Tyson:
