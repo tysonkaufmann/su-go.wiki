@@ -24,9 +24,9 @@ Below are the development standards we will be following for our project.
 - Branch names will be based off of issue number
   - e.g. issue5
 - During development of features and user stories, branches will be based on the individual developer tasks
-  - On completion - submit a pull request
-- If conflicts are stated in the pull request - pull master into your branch to solve the conflicts and then commit the changes - the PR will be automatically updated
-- **After** pull request has been accepted - **delete the issue branch**
+- On completion - submit a pull request
+  - If conflicts are stated in the pull request - pull master into your branch to solve the conflicts and then commit the changes - the PR will be automatically updated
+  - **After** pull request has been accepted - **delete the issue branch**
 
 
 ## Pull Requests:
