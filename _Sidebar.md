@@ -1,3 +1,4 @@
 - [Home](https://github.com/tysonkaufmann/su-go/wiki)
 - [Project Proposal](https://github.com/tysonkaufmann/su-go/wiki/Project-Proposal)
 - [Meeting Minutes](https://github.com/tysonkaufmann/su-go/wiki/Meeting-Minutes)
+- [Development Standards](https://github.com/tysonkaufmann/su-go/wiki/Development-Standards)
