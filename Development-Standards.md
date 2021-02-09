@@ -16,8 +16,7 @@ Below are the development standards we will be following for our project.
   - Leave a blank line
   - Start writing your description, maximum 72 characters long per line. (description is not necessary on all commit messages - only if extra detail is needed)
 - State **why** the commit is done, not what code has changed - that is what looking at the code diff is for
-- If a commit needs to be done to the main branch which does not require a separate branch or pull request (such as documentation) - reference the issue in brackets as is done with pull requests
-  - e.g. "(#31) Add user guide documentation"
+- **Avoid committing directly to the main branch whenever possible.** If no issue exists for a change you wish to make - create a new issue and initialize a pull request
 
 
 ## Branching:
