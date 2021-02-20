@@ -159,3 +159,21 @@ Scribe: Tyson Kaufmann
 - Tyson:
   - Add in branching, commit, and coding standard documentation before start of next week
 
+## Feb 19 @4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- General check-in
+- How to run tests?
+- Fix commit message (reference from 122 to 95)
+
+### Discussion:
+- Running Jest tests: navigate to backend and run 'npm test'
+  - Make sure you do an 'npm install' first
+- Marking rubric for sprint 2 - not required to do functional tests
+- Should refine user stories (no user profile picture on signup)
+
+### Outcomes:
+- Fixed commit message
+- Tyson to review stories / tasks and create architecture diagrams
+- Cheng to finish logout dev task on weekend
