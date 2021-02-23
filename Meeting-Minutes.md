@@ -177,3 +177,32 @@ Scribe: Tyson Kaufmann
 - Fixed commit message
 - Tyson to review stories / tasks and create architecture diagrams
 - Cheng to finish logout dev task on weekend
+
+## Feb 22 @4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Discussion about route completion functionality
+- Testing plan for sprint 3
+- What work still needs to be done
+
+### Discussion:
+- Route completion functionality does not mesh with our project vision
+  - The application is not designed to track user progress, no reason to save completed routes, does not provide any value to the user
+  - If this functionality is omitted, it will not affect the project in any major way
+- Automated testing is now implemented (GitHub Actions) - testing plan document still needs to be created
+- First draft of API diagram presented and discussed - no fundamental issues - may change message representation variables at a later date when more development has been completed
+- Testing plan document reviewed
+  - We already have automated tests live as well as unit tests for individual functions - will need to brainstorm integration test methods and document a plan within this document
+
+### Outcomes:
+- Agreement from all members to remove route completion from the project scope - it does not align with our project vision
+- Tyson:
+  - Will work on finishing up the sequence diagrams for each user story and draft/review testing plan document
+  - Remove route completion issues
+- Harsh:
+  - Will work on UI and front end functionality
+- Mitul:
+  - Add risk tags and user story points to issues
+- Cheng:
+  - Create route model for user created routes issue
