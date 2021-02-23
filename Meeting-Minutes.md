@@ -199,7 +199,7 @@ Scribe: Tyson Kaufmann
 - Agreement from all members to remove route completion from the project scope - it does not align with our project vision
 - Tyson:
   - Will work on finishing up the sequence diagrams for each user story and draft/review testing plan document
-  - Remove route completion related issues ![(User Story: #44)](https://github.com/tysonkaufmann/su-go/issues/44)
+  - Remove route completion related issues [(User Story: #44)](https://github.com/tysonkaufmann/su-go/issues/44)
     - Marking as "Out Of Scope" and closing
 - Harsh:
   - Will work on UI and front end functionality
