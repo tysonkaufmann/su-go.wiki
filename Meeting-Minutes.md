@@ -199,7 +199,8 @@ Scribe: Tyson Kaufmann
 - Agreement from all members to remove route completion from the project scope - it does not align with our project vision
 - Tyson:
   - Will work on finishing up the sequence diagrams for each user story and draft/review testing plan document
-  - Remove route completion issues
+  - Remove route completion related issues (User Story: #44)
+    - Marking as "Out Of Scope" and closing
 - Harsh:
   - Will work on UI and front end functionality
 - Mitul:
