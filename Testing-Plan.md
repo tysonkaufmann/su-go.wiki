@@ -7,35 +7,21 @@ ChangeLog
 
 Table of Contents:
 
-1 [Introduction](#introduction)
-
-1.1 [Scope](#scope)
-
-1.1.1 [In-Scope](#in-scope)
-
-1.1.2 [Out-of-Scope](#out-of-scope)
-
-1.2 [Quality Objective](#quality-objective)
-
-1.3 [Roles and Responsibilities](#roles-and-responsibilities)
-
-2 [Test Methodology](#test-methodology)
-
-2.1 [Overview](#overview)
-
-2.2 [Test Levels](#test-levels)
-
-2.3 [Test Completeness](#test-completeness)
-
-3 [Test Deliverables](#test-deliverables)
-
-4 [Resource & Environment Needs](#resource--environment-needs)
-
-4.1 [Testing Tools](#testing-tools)
-
-4.2 [Test Environment](#test-environment)
-
-5 [Terms/Acronyms](#terms/acronyms)
+- 1 [Introduction](#introduction)
+- 1.1 [Scope](#scope)
+- 1.1.1 [In-Scope](#in-scope)
+- 1.1.2 [Out-of-Scope](#out-of-scope)
+- 1.2 [Quality Objective](#quality-objective)
+- 1.3 [Roles and Responsibilities](#roles-and-responsibilities)
+- 2 [Test Methodology](#test-methodology)
+- 2.1 [Overview](#overview)
+- 2.2 [Test Levels](#test-levels)
+- 2.3 [Test Completeness](#test-completeness)
+- 3 [Test Deliverables](#test-deliverables)
+- 4 [Resource & Environment Needs](#resource--environment-needs)
+- 4.1 [Testing Tools](#testing-tools)
+- 4.2 [Test Environment](#test-environment)
+- 5 [Terms/Acronyms](#terms/acronyms)
 
 
 ## Introduction
