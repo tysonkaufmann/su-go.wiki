@@ -60,15 +60,15 @@ During the early development phase, we focus more on unit testing and integratio
 
 ### Test Completeness
 Test completeness criteria is below:
-All open bugs are fixed or have corresponding issues created
-All current tests (manual and automated) pass
+- All open bugs are fixed or have corresponding issues created
+- All current tests (manual and automated) pass
 
 
 ## Test Deliverables
-Test plan
-Continuously accumulated test cases
-Test results / report
-Code coverage statistics
+- Test plan
+- Continuously accumulated test cases
+- Test results / report
+- Code coverage statistics
 
 ## Resource & Environment Needs
 
