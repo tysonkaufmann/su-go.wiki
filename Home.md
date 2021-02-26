@@ -1,3 +1,3 @@
-Welcome to the su;go wiki!
+### Welcome to the Su;Go wiki!
 
-More wiki info to be added in the coming days... stay tuned!
+Please see the sidebar (to the right) to navigate the currently active wiki pages.
