@@ -207,3 +207,33 @@ Scribe: Tyson Kaufmann
   - Add risk tags and user story points to issues
 - Cheng:
   - Create route model for user created routes issue
+
+## Feb 25 2021 @ 4:30pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- MongoDB Atlas database issues
+- Profile picture on signup
+- Review of documentation (class diagram / sequence diagrams)
+
+### Discussion:
+- If 2 people run tests at the same time, they have inconsistencies since they are both using the same database. Should change it to use a local database during the beginning of the next sprint
+- Harsh: User login and signup should be done tonight
+- Back-end endpoints are completed
+- Server responses are all in string format - (e.g. status is "200" not int 200) - should be changed at a later date 
+- Add redux persistence so token is not lost on refresh
+- username and timestamp are used to produce token, token is not stored on backend (yet) - thus to logout token will just need to be deleted from local user data
+- username required to reset password - does not check with email yet
+- Need to check for duplication of emails during signup
+- Remove ability for user to change username when editing user profile
+- Remove password + new password from editing user profile
+- Story points were added as issue tags for easy viewing and tally-ing at end of sprint
+
+### Outcomes:
+- Tyson:
+  - Finishing up initialization of testing plan with Cheng
+  - Will create branch and PR to add in documentation images + update the wiki
+- Harsh:
+  - Finishing up front-end implementation for this sprint
+- Mitul:
+  - Adding user story points to issues + risk
