@@ -5,3 +5,4 @@
 - [Testing Plan](https://github.com/tysonkaufmann/su-go/wiki/Testing-Plan)
 - System Architecture Documentation
   - [Class / API Diagram](https://github.com/tysonkaufmann/su-go/wiki/Class---API-Diagram)
+  - [Sequence Diagrams](https://github.com/tysonkaufmann/su-go/wiki/Sequence-Diagrams)
