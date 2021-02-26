@@ -3,3 +3,5 @@
 - [Meeting Minutes](https://github.com/tysonkaufmann/su-go/wiki/Meeting-Minutes)
 - [Development Standards](https://github.com/tysonkaufmann/su-go/wiki/Development-Standards)
 - [Testing Plan](https://github.com/tysonkaufmann/su-go/wiki/Testing-Plan)
+- System Architecture Documentation
+  - [Class / API Diagram](https://github.com/tysonkaufmann/su-go/wiki/Class---API-Diagram)
