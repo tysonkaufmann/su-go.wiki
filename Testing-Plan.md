@@ -6,9 +6,13 @@ ChangeLog
 | 0.1 | Feb 25 2021 | Tyson Kaufmann | Initialization of testing plan documentation
 
 Table of Contents:
-1. [Introduction](#introduction)
+
+1 [Introduction](#introduction)
+
 1.1 [Scope](#scope)
+
 1.1.1 [In-Scope](#in-scope)
+
 1.1.2 [Out-of-Scope](#out-of-scope)
 
 
@@ -26,4 +30,5 @@ None so far.
 
 ### Quality Objective
 Objective of our testing:
+- Bugs and issues are identified (and fixed) before changes are made to the main branch
 - 
