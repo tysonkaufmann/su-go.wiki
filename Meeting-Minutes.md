@@ -237,3 +237,41 @@ Scribe: Tyson Kaufmann
   - Finishing up front-end implementation for this sprint
 - Mitul:
   - Adding user story points to issues + risk
+
+## March 2 2021 @ 5:15pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Plan for next sprint
+
+### Discussion:
+- Issue 50
+  - One route can be active per time per user
+  - Traffic
+    - 6h timer
+    - Start button becomes End button
+  - Remove distance from route object, but keep time as required component
+
+### Outcomes:
+- Tyson
+  - Add acceptance criteria to user stories
+  - Look into acceptance testing
+    - Do we automate them? Are they text only?
+
+## March 8 2021 @ 4:15pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Work done so far
+- Any issues / confusion
+- Leaflet progress
+
+### Discussion:
+- Harsh:
+  - Starting on Leaflet, trying to get it working and a small example ready
+- Should create custom icons for leaflet (map pointers)
+- Not much progress can be made until we understand what kind of objects leaflet will be passing
+  - But can start some back-end work prior to implementation (Route will just have a "mapdata" field)
+
+### Outcomes:
+- Do some experimentation with Leaflet and have a quick check-in meeting on Wednesday
