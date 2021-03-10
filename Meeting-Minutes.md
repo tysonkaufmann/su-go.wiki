@@ -275,3 +275,25 @@ Scribe: Tyson Kaufmann
 
 ### Outcomes:
 - Do some experimentation with Leaflet and have a quick check-in meeting on Wednesday
+
+## March 10 2021 @ 4:15pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Mitul taking over back-end development work
+- Leaflet progress
+- Technique seminar ideas
+- Local MongoDB instance
+
+### Discussion:
+- Mitul spoke with Cheng - Cheng will be assisting Harsh on front-end development on this sprint as there is less back-end work to do this sprint
+- Harsh working on viewing route functionality - almost done
+- Cheng will look into adding a local MongoDB database so we can get rid of the Atlas connection
+- Traffic data will be a collection of traffic objects to be queried which should make for a simpler implementation
+- Technique seminar ideas: Verification code system or on react-leaflet
+
+### Outcomes:
+- Check out MongoDB local - how easy is it? Is it possible to have a test collection for tests so we don't interfere with regular data? Is that a good idea?
+- Make issue ticket for technique seminar
+- User stories need acceptance testing
+- Assign people to issues
