@@ -297,3 +297,10 @@ Scribe: Tyson Kaufmann
 - Make issue ticket for technique seminar
 - User stories need acceptance testing
 - Assign people to issues
+
+## March 12 2021 @ 4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Traffic endpoint discussion and confirmation
+  - To start a route, do we want individual endpoints for `POST` requests like `/api/routes/{routeid}/startroute` or an endpoint to handle `POST` and `DELETE` requests such as /api/routes/{routeid}/traffic
