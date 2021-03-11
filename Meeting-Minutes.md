@@ -304,3 +304,4 @@ Scribe: Tyson Kaufmann
 ### Agenda:
 - Traffic endpoint discussion and confirmation
   - To start a route, do we want individual endpoints for `POST` requests like `/api/routes/{routeid}/startroute` or an endpoint to handle `POST` and `DELETE` requests such as /api/routes/{routeid}/traffic
+  - See issue 66 ([Start and End a route](https://github.com/tysonkaufmann/su-go/issues/66))
