@@ -305,3 +305,18 @@ Scribe: Tyson Kaufmann
 - Traffic endpoint discussion and confirmation
   - To start a route, do we want individual endpoints for `POST` requests like `/api/routes/{routeid}/startroute` or an endpoint to handle `POST` and `DELETE` requests such as /api/routes/{routeid}/traffic
   - See issue 66 ([Start and End a route](https://github.com/tysonkaufmann/su-go/issues/66))
+
+### Discussion:
+- The specifics of the traffic endpoints do not really matter - as users are not browsing to the specific endpoints by themselves. The only thing changing endpoints would do is change the strings within the routing tables - so it is not a big issue to worry about.
+  - However, it will most likely be better to remove the `DELETE` endpoints as sending a `POST` request to a delete endpoint is more common. 
+  - Example:
+    - `DELETE` request to `/api/routes/{routeid}` 
+    - `POST` request to `/api/routes/{routeid}/delete`
+    - The functionality would be identical.
+
+### Outcomes:
+- Tyson:
+  - Finish fixing issues and normalize the endpoint change across all issues
+  - Update API diagram
+  - Create sequence diagrams for new user stories for last 2 features
+  - Work on seminar PowerPoint for Tuesday 
