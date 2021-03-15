@@ -320,3 +320,9 @@ Scribe: Tyson Kaufmann
   - Update API diagram
   - Create sequence diagrams for new user stories for last 2 features
   - Work on seminar PowerPoint for Tuesday 
+
+## March 15 2021 @ 4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- WebEx test-run for seminar (Tyson speaks while another member presents slides)
