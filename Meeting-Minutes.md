@@ -326,3 +326,18 @@ Scribe: Tyson Kaufmann
 
 ### Agenda:
 - WebEx test-run for seminar (Tyson speaks while another member presents slides)
+
+## March 19 2021 @ 4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Traffic endpoints and how to handle objects
+
+### Discussion:
+- Filter functionality will be added to front end, no need to make an additional API call. Closing issue [#81](https://github.com/tysonkaufmann/su-go/issues/81).
+- Distance has been removed from route info - possibly see if a plugin exists to get a distance between two points, and add distance between all points in the polyline. (Most likely a sprint 4 task if we want to add that functionality)
+- Getting traffic for a route has an endpoint. Could pose performance issues at a later date. Possibly see to refactor and change how objects are stored/retrieved come sprint 4.
+- Back-end api endpoints are pretty much finished, most work left is on the front-end.
+
+### Outcomes:
+- Closed issue [#81](https://github.com/tysonkaufmann/su-go/issues/81) (not applicable anymore)
