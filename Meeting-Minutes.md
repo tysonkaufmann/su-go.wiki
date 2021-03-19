@@ -327,6 +327,9 @@ Scribe: Tyson Kaufmann
 ### Agenda:
 - WebEx test-run for seminar (Tyson speaks while another member presents slides)
 
+### Discussion:
+- Did a run through of the presentation. Cheng will be presenting slides and Tyson will be speaking. Our test run was finished on time. 
+
 ## March 19 2021 @ 4:00pm (team meeting)
 Scribe: Tyson Kaufmann
 
