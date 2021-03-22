@@ -344,3 +344,19 @@ Scribe: Tyson Kaufmann
 
 ### Outcomes:
 - Closed issue [#81](https://github.com/tysonkaufmann/su-go/issues/81) (not applicable anymore)
+
+## March 22 2021 @ 4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- General check-in for last week of sprint / work remaining
+- Sequence diagram walkthrough for sprint 3 user stories
+- Overview of remaining issues
+
+### Discussion:
+- Cheng got heatmap plugin working!
+- Front-end still needs to be connected to the back-end. Work on this will be happening after Tuesday
+- Filter and sort functionality still need to be implemented
+
+### Outcomes:
+- This week will be focused on finalizing the front-end functionality and connecting it to the back-end
