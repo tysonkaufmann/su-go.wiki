@@ -360,3 +360,17 @@ Scribe: Tyson Kaufmann
 
 ### Outcomes:
 - This week will be focused on finalizing the front-end functionality and connecting it to the back-end
+
+## March 24 2021 @ 4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- General check-in for last week of sprint / work remaining
+
+### Discussion:
+- Cheng & Harsh
+  - Working on start and end route endpoints
+  - Sort functionality
+  - Work is on track for being completed by tomorrow
+- Future work idea: Auto-calculate distance and time based on route type (walking has a set speed, cycling has a set speed, etc.)
+  - There should be a plugin that exists which can calculate distance based on two co-ordinates 
