@@ -374,3 +374,19 @@ Scribe: Tyson Kaufmann
   - Work is on track for being completed by tomorrow
 - Future work idea: Auto-calculate distance and time based on route type (walking has a set speed, cycling has a set speed, etc.)
   - There should be a plugin that exists which can calculate distance based on two co-ordinates 
+
+## March 25 2021 @ 4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- General check-in for end of sprint 3 work / issues
+
+### Discussion:
+- Final work has been completed (see PR [#111](https://github.com/tysonkaufmann/su-go/pull/111))
+- All core features / functionality working as intended
+- Ideas for Sprint 4
+  - Refactor to add clicking route marker to get details functionality
+  - Need to separate testing database from user database
+  - Change default co-ordinate setting to north America rather than the default (near Africa)
+    - Will minimize time to go to the users current location
+  - Voting system for routes
