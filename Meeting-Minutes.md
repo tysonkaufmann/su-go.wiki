@@ -390,3 +390,12 @@ Scribe: Tyson Kaufmann
   - Change default co-ordinate setting to north America rather than the default (near Africa)
     - Will minimize time to go to the users current location
   - Voting system for routes
+
+## March 26 2021 @ 2:00pm (Sprint 3 evaluation)
+Scribe: Tyson Kaufmann
+
+### Discussion:
+- No issues with work so far, got a thumbs up for work completed / testing suite / plans for sprint 4
+- Need to double-check we have integration testing for sprint 4
+  - We do have integration tests, but they are ran alongside unit tests
+  - Should separate unit and integration tests into separate workflows
