@@ -399,3 +399,20 @@ Scribe: Tyson Kaufmann
 - Need to double-check we have integration testing for sprint 4
   - We do have integration tests, but they are ran alongside unit tests
   - Should separate unit and integration tests into separate workflows
+
+## March 26 2021 @ 4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- Sprint 4 prep
+
+### Discussion:
+- Sprint 4 objectives - priority in descending order
+  - Refactor map container and implement marker clicking to retrieve route information
+  - Refactor tests to not use existing data within the database
+  - Automatically get distance from marker points when creating a route
+  - Create sticky header when user starts route - indicating time left and easy access to go to route
+  - Implement a voting system for routes (feature)
+  - Implement on-click marker dragging when creating a route
+  - Implement title searching using existing search box within landing page and route page (currently not in use)
+  - Custom image uploading for user profile pictures and routes
