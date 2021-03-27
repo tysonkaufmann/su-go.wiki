@@ -4,6 +4,7 @@ ChangeLog
 | Version | Change Date | By | Description
 | --- | --- | --- | --- |
 | 0.1 | Feb 25 2021 | Tyson Kaufmann + Cheng Li | Initialization of testing plan documentation
+| 0.2 | Mar 26 2021 | Tyson Kaufmann | Revision
 
 Table of Contents:
 
@@ -26,7 +27,7 @@ Table of Contents:
 
 ## Introduction
 
-Our testing strategies for Su;Go will be to use Jest as well as the React Testing Library for the testing of the front-end as well as back-end. Automated tests will be set up with GitHub Actions. Two separate workflows will be created in order to test the back-end as well as the front-end.
+Our testing strategies for Su;Go will be to use Jest as the main testing library for unit and integration testing. Automated tests will be set up with GitHub Actions. Two separate workflows will be created for unit testing suites and integration testing suites.
 
 ### Scope
 
@@ -62,6 +63,7 @@ During the early development phase, we focus more on unit testing and integratio
 Test completeness criteria is below:
 - All open bugs are fixed or have corresponding issues created
 - All current tests (manual and automated) pass
+- Acceptance testing for front-end components pass and are approved by the customer
 
 
 ## Test Deliverables
