@@ -416,3 +416,6 @@ Scribe: Tyson Kaufmann
   - Implement on-click marker dragging when creating a route
   - Implement title searching using existing search box within landing page and route page (currently not in use)
   - Custom image uploading for user profile pictures and routes
+
+## March 26 2021 @ 4:00pm (team meeting)
+Scribe: Tyson Kaufmann
