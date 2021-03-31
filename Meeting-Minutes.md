@@ -417,5 +417,14 @@ Scribe: Tyson Kaufmann
   - Implement title searching using existing search box within landing page and route page (currently not in use)
   - Custom image uploading for user profile pictures and routes
 
-## March 26 2021 @ 4:00pm (team meeting)
+## March 31 2021 @ 4:00pm (team meeting)
 Scribe: Tyson Kaufmann
+
+### Agenda:
+- General check-in
+
+### Discussion:
+- Cheng has refactored the map container to allow route details to be gathered on marker click
+- Functions exist to get distance - don't need to use a plugin
+- Separate unit tests and integration tests into different workflows
+- Start on release documentation
