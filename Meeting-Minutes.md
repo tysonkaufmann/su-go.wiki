@@ -428,3 +428,21 @@ Scribe: Tyson Kaufmann
 - Functions exist to get distance - don't need to use a plugin
 - Separate unit tests and integration tests into different workflows
 - Start on release documentation
+
+## April 5 2021 @ 4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- General check-in
+
+### Discussion:
+- Cheng
+  - Finished countdown timer ([Issue #121](https://github.com/tysonkaufmann/su-go/issues/121))
+  - Has most of voting system implemented for front-end. Will finish rest of dev tasks by end of day today
+  - PR will bundle both of these issues together
+- Harsh
+  - Implemented route distance calculation functionality ([PR #127](https://github.com/tysonkaufmann/su-go/pull/127))
+  - Fixed marker draggable issue ([PR #126](https://github.com/tysonkaufmann/su-go/pull/126)
+- Mitul
+  - Finished back-end system to implement voting functionality ([PR #123](https://github.com/tysonkaufmann/su-go/pull/123))
+  - Refactored tests to not use existing data (tests will run on fresh database) (same PR as above)
