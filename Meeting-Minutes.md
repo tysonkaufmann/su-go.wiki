@@ -442,7 +442,7 @@ Scribe: Tyson Kaufmann
   - PR will bundle both of these issues together
 - Harsh
   - Implemented route distance calculation functionality ([PR #127](https://github.com/tysonkaufmann/su-go/pull/127))
-  - Fixed marker draggable issue ([PR #126](https://github.com/tysonkaufmann/su-go/pull/126)
+  - Fixed marker draggable issue ([PR #126](https://github.com/tysonkaufmann/su-go/pull/126))
 - Mitul
   - Finished back-end system to implement voting functionality ([PR #123](https://github.com/tysonkaufmann/su-go/pull/123))
   - Refactored tests to not use existing data (tests will run on fresh database) (same PR as above)
