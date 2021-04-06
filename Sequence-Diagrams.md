@@ -65,4 +65,12 @@ Description: As a user, I should be able to sort routes by distance, time, and t
 
 ![sequence-sortroutes](https://github.com/tysonkaufmann/su-go/blob/main/documentation/images/sequence%20-%20sortroutes.png)
 
+## [[STORY] Vote on a Route (#113)](https://github.com/tysonkaufmann/su-go/issues/113)
+Description: As a user, I should be able to vote on a route so that I may give my opinion to other users on the routes quality
 
+![sequence-voteroute](https://github.com/tysonkaufmann/su-go/blob/main/documentation/images/sequence%20-%20voteroute.png)
+
+## [[STORY] View Route Voting Score (#114)](https://github.com/tysonkaufmann/su-go/issues/114)
+Description: As a user, I should be able to view votes on a route so I may be informed of a routes quality
+
+![sequence-viewroutevotescore](https://github.com/tysonkaufmann/su-go/blob/main/documentation/images/sequence%20-%20viewroutevotescore.png)
