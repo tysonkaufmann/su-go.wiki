@@ -446,3 +446,19 @@ Scribe: Tyson Kaufmann
 - Mitul
   - Finished back-end system to implement voting functionality ([PR #123](https://github.com/tysonkaufmann/su-go/pull/123))
   - Refactored tests to not use existing data (tests will run on fresh database) (same PR as above)
+
+## April 7 2021 @ 4:00pm (team meeting)
+Scribe: Tyson Kaufmann
+
+### Agenda:
+- General check-in
+- Project release documentation
+- Static analysis tools
+
+### Discussion:
+- All functionality for final release is complete
+  - Should remove search bar - is unused
+- Peer programming with Harsh
+  - Setting up eslint
+  - Ran into configuration issues, draft PR is failing
+  - Will continue with fixes for the linter tomorrow
