@@ -2,10 +2,8 @@ Below are the development standards we will be following for our project.
 
 
 ## Coding:
-- Please follow the w3schools style guides for the following:
-  - [JavaScript](https://www.w3schools.com/js/js_conventions.asp)
-  - [HTML](https://www.w3schools.com/html/html5_syntax.asp)
-  - [CSS](https://www.w3schools.com/css/css_syntax.asp)
+- JavaScript Standard style will be followed for all code written in front-end and back-end. Enforcement of coding standards will be through the use of a github action running an ESLint linting workflow.
+- [JavaScript Standard style link.](https://github.com/standard/standard)
 
 
 ## Commit messages:
