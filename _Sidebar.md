@@ -6,3 +6,6 @@
 - System Architecture Documentation
   - [Class / API Diagram](https://github.com/tysonkaufmann/su-go/wiki/Class---API-Diagram)
   - [Sequence Diagrams](https://github.com/tysonkaufmann/su-go/wiki/Sequence-Diagrams)
+- Guides
+  - [Setup Guide](https://github.com/tysonkaufmann/su-go/wiki/Setup-Guide)
+  - [User Manual](https://github.com/tysonkaufmann/su-go/wiki/User-Manual)
