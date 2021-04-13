@@ -5,6 +5,7 @@ ChangeLog
 | --- | --- | --- | --- |
 | 0.1 | Feb 25 2021 | Tyson Kaufmann + Cheng Li | Initialization of testing plan documentation
 | 0.2 | Mar 26 2021 | Tyson Kaufmann | Revision
+| 1.0 | April 13 2021 | Tyson Kaufmann | Final Release
 
 Table of Contents:
 
@@ -27,12 +28,14 @@ Table of Contents:
 
 ## Introduction
 
-Our testing strategies for Su;Go will be to use Jest as the main testing library for unit and integration testing. Automated tests will be set up with GitHub Actions. Two separate workflows will be created for unit testing suites and integration testing suites.
+Our testing strategies for Su;Go will be to use Jest as the main testing library for unit and integration testing. Automated tests will be set up with GitHub Actions. One workflow will be responsible for running unit and integration testing and gather code coverage metrics as well. Acceptance testing for front end interaction will be done manually with steps present on each individual user story.
+
+For code linting - a workflow will handle running ESLint to check the main branch as well as any PR for static code errors. The code standards used with ESLint will be the JavaScript Standard format. [Info available here.](https://github.com/standard/standard)
 
 ### Scope
 
 #### In-Scope
-All individual developer made functions should have associated tests.
+All individual developer made functions for back-end logic should have associated unit and integration tests.
 
 #### Out-of-Scope
 Libraries or interfaces that are not directly related to a developer task / user story / feature will not have associated tests. E.g. pre-existing database logic.
@@ -40,6 +43,7 @@ Libraries or interfaces that are not directly related to a developer task / user
 ### Quality Objective
 Objective of our testing:
 - Bugs and issues are identified (and fixed) before changes are made to the main branch
+- Ensure no static-code inefficiencies or errors
 - Verify the operability of Su;Go
 
 ### Roles and Responsibilities
@@ -57,13 +61,15 @@ Objective of our testing:
 We use a combination of TDD and incremental testing as our testing methodology. Before a new functionality is implemented, developers are responsible for writing unit tests and integration tests for any new code to be added. The associated developer tasks are only considered complete if all new and existing tests are passed. We repeat the process when each new functionality is introduced, in order to consistently maintain a healthy codebase.
 
 ### Test Levels
-During the early development phase, we focus more on unit testing and integration testing. System testing will be taken into consideration when our application gets bigger, to ensure the interactions of components are reliable, performant and secure.
+- Unit Testing: Automated tests for individual functions that ensure proper exception handling of edge cases and expected functionality.
+- Integration Testing: Automated testing for components to ensure proper implementation with other components and database logic.
+- Acceptance Testing: Manual user testing to ensure expected functionality from front-end combined with back-end logic.
 
 ### Test Completeness
 Test completeness criteria is below:
 - All open bugs are fixed or have corresponding issues created
 - All current tests (manual and automated) pass
-- Acceptance testing for front-end components pass and are approved by the customer
+- Acceptance testing for front-end components pass and are approved by the user/customer
 
 
 ## Test Deliverables
@@ -71,6 +77,7 @@ Test completeness criteria is below:
 - Continuously accumulated test cases
 - Test results / report
 - Code coverage statistics
+- Linting results / report
 
 ## Resource & Environment Needs
 
@@ -81,13 +88,17 @@ GitHub Actions
 Jest
 - Testing framework
 
+ESLint
+- Linting framework
+
 ### Test Environment
 Minimum hardware requirements to test:
-- Unknown at the moment
+- N/A
 
 Additional software required for testing:
 - MongoDB
 - NodeJs
+- ESLint
 
 ## Terms/Acronyms
 List of terms or acronyms used in the project
