@@ -14,7 +14,7 @@ Clone the repo ```https://github.com/tysonkaufmann/su-go.git```
 > > backend
 > > > ### Install dependencies
 > > >  ```npm install```
-> > > > ```.env``` _**Add the mongodb environment variables to access and the database**_
+> > > > ```.env``` _**Add the mongodb environment variables to access and start the database**_
 > > > ### To start the backend
 > > >  ```npm start```
 > > >  Default port: ```5000``` 
